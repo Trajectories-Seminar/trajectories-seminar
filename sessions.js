@@ -12,6 +12,8 @@
      title        title of the talk
      photo        file name of a square photo saved in img/speakers/
                   e.g. "jane-doe.jpg"; leave "" if none
+     coauthors    optional; e.g. "Jane Roe (University of X)".
+                  Shown only as a small note under the abstract
      abstract     full abstract, between the two ` marks.
                   Leave an empty line between paragraphs.
 
@@ -44,11 +46,12 @@ const SESSIONS = [
   {
     date: "2027-04-05",
     time: "16:00 to 17:00 CEST",
-    speaker: "",
-    affiliation: "",
-    title: "",
-    photo: "",
-    abstract: ``
+    speaker: "Fabian Kratz",
+    affiliation: "University of Zurich and Karlsruhe University of Education",
+    title: "Cumulative Inequality and Attitude Formation: Educational Polarization in Concerns about Immigration across the Life Course",
+    photo: "Foto_Kratz_2026_Homepage.jpg",
+    coauthors: "Lena Jost (LMU Munich)",
+    abstract: `We introduce the life-course polarization model, which posits that attitudinal differences between advantaged and disadvantaged groups widen over the life course. The model links chronological aging to social aging, defined as movement through age-graded life stages marked by critical life events. It posits that age-related attitude change is not universal but differs across social groups. It further proposes that critical life events can become polarization points because groups differ in the timing and incidence of experiencing these events and in their attitudinal responses to them. We assess this framework by examining educational differences in immigration concerns using the German Socio-Economic Panel. Growth-curve analyses show that educational differences widen during early adulthood. Transition-centered analyses show educational differences in timing and incidence of work- and family-related events and stronger subsequent increases in concerns among lower-educated individuals. These results support the argument that socially structured life-course processes contribute to widening attitudinal divides.`
   },
 
   {
@@ -100,7 +103,7 @@ Second paragraph of the abstract.`
    Below this line: code that builds the pages. No need to edit.
    --------------------------------------------------------- */
 
-const MAILING_LIST = "https://forms.gle/ykmVEqkMAmxYS43w5";
+const MAILING_LIST = "https://docs.google.com/forms/d/e/1FAIpQLSfdUnQs_CSkBZcyWVckI_tM_lnkocPC4uS4KGiAFm4qF8Vs3Q/viewform?hl=en";
 
 function fmtDate(iso, opts) {
   const [y, m, d] = iso.split("-").map(Number);
@@ -166,6 +169,8 @@ function renderSessionPage() {
   const paras = s.abstract.trim()
     ? s.abstract.trim().split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join("")
     : `<p class="note">The abstract will be available soon.</p>`;
+  const joint = s.coauthors && s.coauthors.trim()
+    ? `<p class="note">Joint work with ${esc(s.coauthors.trim())}.</p>` : "";
   el.innerHTML = `
     <div class="wrap talk-head">
       <div>
@@ -179,7 +184,7 @@ function renderSessionPage() {
     </div>
     <section class="block"><div class="wrap">
       <h2>Abstract</h2>
-      <div class="prose">${paras}
+      <div class="prose">${paras}${joint}
         ${isPast(s) ? "" : `<div class="attend"><p>The session is on Zoom. The link goes out to the mailing list beforehand.</p>
         <a class="join" href="${MAILING_LIST}" target="_blank" rel="noopener">Join the mailing list</a></div>`}
       </div>
