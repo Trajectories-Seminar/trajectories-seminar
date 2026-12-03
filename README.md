@@ -33,6 +33,7 @@ To change the font, replace the Google Fonts `<link>` in the `<head>` of each pa
 
 1. Open `sessions.js`.
 2. Find the block with the right date and fill in `speaker`, `affiliation`, `title`, `photo`, and `abstract`.
+   Co-authors are optional: add `coauthors: "Name (Institution)"`. They appear only as a small note under the abstract.
 3. Save the speaker photo in `img/speakers/` with the same file name written in `photo`.
 
 The home page lists the session with photo, name, affiliation, title, and date. Clicking it opens the page with the full abstract. Sessions without a speaker show as "To be announced". Past sessions move to *Past sessions* by themselves.
@@ -40,3 +41,8 @@ The home page lists the session with photo, name, affiliation, title, and date. 
 ## Publishing
 
 Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`. The site updates a minute or two after each push.
+
+## Browser cache
+
+Pages load `style.css` and `sessions.js` with a version tag, e.g. `sessions.js?v=20261120`.
+After changing either file, update the tag in every `.html` file (any new value, such as today's date), so visitors' browsers fetch the new version instead of an old saved copy.
