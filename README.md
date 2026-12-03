@@ -5,7 +5,7 @@ Static website for the **Trajectories** online seminar series, hosted on GitHub 
 ## Files
 
 - `index.html`: main page (practical details, forthcoming sessions, format, about the series)
-- `about.html`: *Who we are*, with photos and short bios of the convenors
+- `about.html`: *About*, with photos and short bios of the convenors
 - `legal.html`: legal notice
 - `sessions.js`: the list of sessions (speaker, affiliation, title, photo, abstract). The only file to edit for the programme
 - `session.html`: abstract page, filled in automatically from `sessions.js`
