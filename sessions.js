@@ -46,12 +46,11 @@ const SESSIONS = [
   {
     date: "2027-04-05",
     time: "16:00 to 17:00 CEST",
-    speaker: "Fabian Kratz",
-    affiliation: "University of Zurich and Karlsruhe University of Education",
-    title: "Cumulative Inequality and Attitude Formation: Educational Polarization in Concerns about Immigration across the Life Course",
-    photo: "Foto_Kratz_2026_Homepage.jpg",
-    coauthors: "Lena Jost (LMU Munich)",
-    abstract: `We introduce the life-course polarization model, which posits that attitudinal differences between advantaged and disadvantaged groups widen over the life course. The model links chronological aging to social aging, defined as movement through age-graded life stages marked by critical life events. It posits that age-related attitude change is not universal but differs across social groups. It further proposes that critical life events can become polarization points because groups differ in the timing and incidence of experiencing these events and in their attitudinal responses to them. We assess this framework by examining educational differences in immigration concerns using the German Socio-Economic Panel. Growth-curve analyses show that educational differences widen during early adulthood. Transition-centered analyses show educational differences in timing and incidence of work- and family-related events and stronger subsequent increases in concerns among lower-educated individuals. These results support the argument that socially structured life-course processes contribute to widening attitudinal divides.`
+    speaker: "Macarena Ares",
+    affiliation: "",
+    title: "",
+    photo: "",
+    abstract: ``
   },
 
   {
@@ -77,11 +76,12 @@ const SESSIONS = [
   {
     date: "2027-06-28",
     time: "16:00 to 17:00 CEST",
-    speaker: "",
-    affiliation: "",
-    title: "",
-    photo: "",
-    abstract: ``
+    speaker: "Fabian Kratz",
+    affiliation: "University of Zurich and Karlsruhe University of Education",
+    title: "Cumulative Inequality and Attitude Formation: Educational Polarization in Concerns about Immigration across the Life Course",
+    photo: "Foto_Kratz_2026_Homepage.jpg",
+    coauthors: "Lena Jost (LMU Munich)",
+    abstract: `We introduce the life-course polarization model, which posits that attitudinal differences between advantaged and disadvantaged groups widen over the life course. The model links chronological aging to social aging, defined as movement through age-graded life stages marked by critical life events. It posits that age-related attitude change is not universal but differs across social groups. It further proposes that critical life events can become polarization points because groups differ in the timing and incidence of experiencing these events and in their attitudinal responses to them. We assess this framework by examining educational differences in immigration concerns using the German Socio-Economic Panel. Growth-curve analyses show that educational differences widen during early adulthood. Transition-centered analyses show educational differences in timing and incidence of work- and family-related events and stronger subsequent increases in concerns among lower-educated individuals. These results support the argument that socially structured life-course processes contribute to widening attitudinal divides.`
   }
 
   /* EXAMPLE of a confirmed session (copy, paste above, and edit):
