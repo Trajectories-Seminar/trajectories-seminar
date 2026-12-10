@@ -58,7 +58,7 @@ const SESSIONS = [
   {
     date: "2027-04-26",
     time: "16:00 to 17:00 CEST",
-    speaker: "Franziska Viet",
+    speaker: "Franziska Veit",
     affiliation: "",
     title: "",
     photo: "",
