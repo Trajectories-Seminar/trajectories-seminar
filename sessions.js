@@ -8,6 +8,8 @@
      date         "YYYY-MM-DD"  (also used as the page address)
      time         e.g. "16:00 to 17:00 CET"
      speaker      full name; leave "" if not yet confirmed
+                  (with a speaker but no title, the site shows
+                  "Title to be announced")
      affiliation  institution
      title        title of the talk
      photo        file name of a square photo saved in img/speakers/
@@ -36,10 +38,10 @@ const SESSIONS = [
   {
     date: "2027-02-22",
     time: "16:00 to 17:00 CET",
-    speaker: "",
+    speaker: "Ansgar Hudde",
     affiliation: "",
     title: "",
-    photo: "",
+    photo: "Hudde_Ansgar.jpg",
     abstract: ``
   },
 
@@ -56,7 +58,7 @@ const SESSIONS = [
   {
     date: "2027-04-26",
     time: "16:00 to 17:00 CEST",
-    speaker: "",
+    speaker: "Franziska Viet",
     affiliation: "",
     title: "",
     photo: "",
@@ -66,10 +68,10 @@ const SESSIONS = [
   {
     date: "2027-06-07",
     time: "16:00 to 17:00 CEST",
-    speaker: "",
+    speaker: "Reto Mitteregger",
     affiliation: "",
     title: "",
-    photo: "",
+    photo: "RetoMitteregger.jpeg",
     abstract: ``
   },
 
@@ -109,7 +111,8 @@ function fmtDate(iso, opts) {
   const [y, m, d] = iso.split("-").map(Number);
   return new Date(y, m - 1, d).toLocaleDateString("en-GB", opts);
 }
-function isConfirmed(s) { return s.speaker.trim() !== "" && s.title.trim() !== ""; }
+function isConfirmed(s) { return s.speaker.trim() !== ""; }
+function titleOf(s) { return s.title.trim() || "Title to be announced"; }
 function isPast(s) {
   const [y, m, d] = s.date.split("-").map(Number);
   return new Date(y, m - 1, d, 23, 59) < new Date();
@@ -136,7 +139,7 @@ function rowHTML(s) {
   }
   return `<li><a class="session" href="session.html?date=${esc(s.date)}">
     ${dayHTML(s)}${picHTML(s)}
-    <div><h3>${esc(s.title)}</h3>${whoHTML(s)}</div>
+    <div><h3>${esc(titleOf(s))}</h3>${whoHTML(s)}</div>
   </a></li>`;
 }
 
@@ -164,7 +167,7 @@ function renderSessionPage() {
     el.innerHTML = `<div class="wrap" style="padding-top:56px"><p>This session could not be found. <a href="index.html#programme">See the full programme</a>.</p></div>`;
     return;
   }
-  document.title = `${s.title} | Trajectories`;
+  document.title = `${s.speaker} | Trajectories`;
   const full = fmtDate(s.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const paras = s.abstract.trim()
     ? s.abstract.trim().split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join("")
@@ -176,7 +179,7 @@ function renderSessionPage() {
       <div>
         <a class="back" href="index.html#programme">Back to the programme</a>
         <p class="when">${full}, ${esc(s.time)}</p>
-        <h1>${esc(s.title)}</h1>
+        <h1>${esc(titleOf(s))}</h1>
         ${whoHTML(s)}
         ${isPast(s) ? "" : `<p class="calrow"><button type="button" class="cal" data-cal="${esc(s.date)}">Add to calendar</button><a class="gcal" href="${googleLink(s)}" target="_blank" rel="noopener">Google Calendar</a></p>`}
       </div>
@@ -238,7 +241,7 @@ function eventTitle(s) {
 function eventDetails(s) {
   const lines = [];
   if (isConfirmed(s)) {
-    lines.push(`"${s.title}"`);
+    if (s.title.trim()) lines.push(`"${s.title}"`);
     lines.push(`${s.speaker}${s.affiliation ? ", " + s.affiliation : ""}`);
     lines.push("");
   } else {
