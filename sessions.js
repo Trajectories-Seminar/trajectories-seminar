@@ -50,8 +50,9 @@ const SESSIONS = [
     time: "16:00 to 17:00 CEST",
     speaker: "Macarena Ares",
     affiliation: "",
-    title: "",
-    photo: "",
+    title: "Old and New Class Milieus of Intergenerational Left-Wing Socialization",
+    photo: "Ares_Macarena.jpg",
+    coauthors: "Mathilde van Ditmars (University of Milan)",
     abstract: ``
   },
 
