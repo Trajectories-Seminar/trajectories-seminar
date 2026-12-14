@@ -39,7 +39,7 @@ const SESSIONS = [
     date: "2027-02-22",
     time: "16:00 to 17:00 CET",
     speaker: "Ansgar Hudde",
-    affiliation: "",
+    affiliation: "University of Cologne",
     title: "",
     photo: "Hudde_Ansgar.jpg",
     abstract: ``
@@ -49,7 +49,7 @@ const SESSIONS = [
     date: "2027-04-05",
     time: "16:00 to 17:00 CEST",
     speaker: "Macarena Ares",
-    affiliation: "",
+    affiliation: "University of Barcelona",
     title: "Old and New Class Milieus of Intergenerational Left-Wing Socialization",
     photo: "Ares_Macarena.jpg",
     coauthors: "Mathilde van Ditmars (University of Milan)",
@@ -60,9 +60,10 @@ const SESSIONS = [
     date: "2027-04-26",
     time: "16:00 to 17:00 CEST",
     speaker: "Franziska Veit",
-    affiliation: "",
-    title: "",
-    photo: "",
+    affiliation: "Humboldt University of Berlin",
+    title: "Why Does Birthplace Matter? Density, Distance, Diversity and Cosmopolitan Attitudes in Germany",
+    photo: "Veit_Franziska.jpg",
+    coauthors: "Davide Luca and Neil Lee",
     abstract: ``
   },
 
@@ -70,7 +71,7 @@ const SESSIONS = [
     date: "2027-06-07",
     time: "16:00 to 17:00 CEST",
     speaker: "Reto Mitteregger",
-    affiliation: "",
+    affiliation: "Humboldt University of Berlin",
     title: "",
     photo: "RetoMitteregger.jpeg",
     abstract: ``
