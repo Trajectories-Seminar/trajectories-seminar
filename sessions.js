@@ -40,7 +40,7 @@ const SESSIONS = [
     time: "16:00 to 17:00 CET",
     speaker: "Ansgar Hudde",
     affiliation: "University of Cologne",
-    title: "",
+    title: "Political Divides in Dating and Partner Choice",
     photo: "Hudde_Ansgar.jpg",
     abstract: ``
   },
@@ -72,9 +72,9 @@ const SESSIONS = [
     time: "16:00 to 17:00 CEST",
     speaker: "Reto Mitteregger",
     affiliation: "Humboldt University of Berlin",
-    title: "",
+    title: "Divided at the Ballot Box? Gender and Generation Gaps in Direct Democratic Votes (1981–2026)",
     photo: "RetoMitteregger.jpeg",
-    abstract: ``
+    abstract: `An emerging literature has demonstrated increasing gender gaps in advanced democracies, with young women being the most progressive group. Yet most of this evidence rests on issue preferences and vote choice, leaving open whether such differences also emerge in the decision to participate itself. We extend this perspective by focusing on direct democracy. We expect that attitudinal gaps should translate into behavioral differences and argue that these emerge through political socialization: the issues dominating public debate when citizens come of age shape durable ideological predispositions that guide political behavior and structure the likelihood of turning out to vote for different direct democratic proposals. To test this, we exploit all existing survey data on federal direct democratic proposals in Switzerland (1981–2026), including 381 unique votes, and complement these with register data on turnout covering the entire electorate of the city of St. Gallen and eight further municipalities in the canton of St. Gallen (2010–2026). We analyze whether different generations of men and women diverge in their political behavior, focusing on both turnout and vote choice. Overall, we show that recently socialized cohorts of both men and women have become increasingly likely to take the progressive position, particularly on gender- and sexuality-related proposals, but that this shift is even stronger for women. We also show that young women are more likely to turn out for gender- and sexuality-related votes in the first place than their male peers. The study has broad implications for understanding how gender gaps formed during political socialization translate into political behavior.`
   },
 
   {
